@@ -4,26 +4,23 @@
 
 常规题一页展示题干、选项、正确答案和解析。遇到长题干、长选项或长解析，题目页保留题干、选项和正确答案，完整解析放在紧接的下一页。共用题干和共用选项会放入各自对应的题页。
 
-## 安装
+## 通过 AI 对话安装
+
+打开 Codex 或腾讯 WorkBuddy，新建对话，复制对应的安装指令发给 AI。安装完成后，让 AI 确认技能名和安装位置。若客户端需要重新加载技能，开一个新对话再使用。
 
 ### Codex
 
-在 macOS 或 Linux 终端执行以下命令，将技能安装到用户目录，供各项目使用：
+> 请把 https://github.com/whitewatercn/exam-live-ppt 安装为我的 Codex 用户级技能。请读取仓库里的 SKILL.md，使用 Codex 支持的方式安装 exam-live-ppt，让我在所有项目中都能使用。安装后请检查是否成功，并告诉我怎样调用。
 
-```bash
-mkdir -p ~/.agents/skills
-git clone https://github.com/whitewatercn/exam-live-ppt.git ~/.agents/skills/exam-live-ppt
-```
-
-只在某个项目使用时，把仓库放在项目根目录的 `.agents/skills/exam-live-ppt/` 下。也可以手动下载仓库，把 [SKILL.md](SKILL.md) 放在同样的位置。安装后打开一个 Codex 聊天，输入 `$exam-live-ppt` 选择技能。如果技能列表里没出现，重启 Codex 后再试。[Codex 技能文档](https://developers.openai.com/codex/skills)
+安装成功后，可以在 Codex 对话中输入 `$exam-live-ppt`。[Codex 技能文档](https://developers.openai.com/codex/skills)
 
 ### 腾讯 WorkBuddy
 
-1. 在本仓库点击 **Code → Download ZIP**。也可以将含有 `SKILL.md` 的 `exam-live-ppt` 文件夹压缩成 ZIP。
-2. 在 WorkBuddy 打开 **专家·技能·连接器 → 技能 → 添加技能 → 上传技能**，选择 ZIP。部分版本的入口叫「导入技能」。
-3. 在已安装技能列表中确认 `exam-live-ppt` 已启用，再新建对话使用。[WorkBuddy 上传技能入口示例](https://main.qcloudimg.com/raw/document/product/pdf/862_129183_cn.pdf#page=5)
+> 请把 https://github.com/whitewatercn/exam-live-ppt 安装为我的 WorkBuddy 技能。请读取仓库里的 SKILL.md，按当前 WorkBuddy 版本支持的方式导入并启用 exam-live-ppt。如果需要我在客户端确认或上传文件，请先准备好可导入的技能包，再告诉我在哪里操作。
 
-其他支持 Agent Skills 的工具，可以按该工具的说明导入含有 `SKILL.md` 的文件夹或 ZIP。生成 PPT 需要宿主支持读取附件，并具备创建演示文稿或写出 `.pptx` 的能力。
+安装成功后，新建对话并说「使用 exam-live-ppt 技能」。如果当前版本要求手动确认，按 AI 提示在技能界面完成导入。[WorkBuddy 上传技能入口示例](https://main.qcloudimg.com/raw/document/product/pdf/862_129183_cn.pdf#page=5)
+
+其他支持 Agent Skills 的 AI 工具，也可以发送仓库链接，请它按自己的方式安装其中的 `SKILL.md`。生成 PPT 需要宿主支持读取附件，并具备创建演示文稿或写出 `.pptx` 的能力。
 
 ## 用 Word 或 Excel 生成 PPT
 
